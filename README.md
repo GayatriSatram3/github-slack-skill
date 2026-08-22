@@ -1,1 +1,1 @@
-test
+Testing GitHub to Slack notification
